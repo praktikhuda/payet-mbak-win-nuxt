@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Rina S.",
+    "location": "Surabaya",
+    "role": "Klien Pengantin",
+    "quote": "Awalnya ragu kirim kain kebaya akad lewat ekspedisi, tapi hasilnya jauh melebihi ekspektasi. Jahitannya sangat rapat, kristalnya mewah saat terkena lampu, dan bagian dalamnya halus tidak bikin gatal.",
+    "is_sample": true
+  },
+  {
+    "id": 2,
+    "name": "Dinda P.",
+    "location": "Yogyakarta",
+    "role": "Klien Wisuda",
+    "quote": "Baju wisuda biasa langsung kelihatan mewah seperti gaun butik mahal setelah dipayet oleh Mbak Win. Pengerjaannya juga selesai sebelum tanggal deadline.",
+    "is_sample": true
+  },
+  {
+    "id": 3,
+    "name": "Atikah Kebaya Atelier",
+    "location": "",
+    "role": "Mitra Butik",
+    "quote": "Sangat terbantu bekerja sama dengan Mbak Win untuk pesanan kebaya pesta musiman. Pengerjaannya disiplin waktu, simpul rapi, dan komunikasinya sangat mudah.",
+    "is_sample": true
+  }
+]

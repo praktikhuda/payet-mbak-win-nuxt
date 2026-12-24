@@ -1,0 +1,114 @@
+{
+  "categories": [
+    {
+      "value": "semua",
+      "label": "Semua"
+    },
+    {
+      "value": "kebaya-pengantin",
+      "label": "Kebaya Pengantin"
+    },
+    {
+      "value": "gaun-pesta-wisuda",
+      "label": "Gaun Pesta & Wisuda"
+    },
+    {
+      "value": "detail-manik",
+      "label": "Detail Manik (Macro Close-Up)"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "slug": "kebaya-akad-brokat-putih",
+      "title": "Kebaya Akad Brokat Putih",
+      "kategori": "kebaya-pengantin",
+      "image": "/images/dummy/galeri-kebaya-akad-brokat-putih.svg",
+      "alt": "Kebaya akad brokat putih dengan payet mutiara dan kristal di area dada",
+      "is_dummy": true
+    },
+    {
+      "id": 2,
+      "slug": "kebaya-resepsi-kristal-ceko",
+      "title": "Kebaya Resepsi Kristal Ceko",
+      "kategori": "kebaya-pengantin",
+      "image": "/images/dummy/galeri-kebaya-resepsi-kristal-ceko.svg",
+      "alt": "Kebaya resepsi pengantin dengan payet kristal ceko berkilau",
+      "is_dummy": true
+    },
+    {
+      "id": 3,
+      "slug": "veil-pengantin-mutiara",
+      "title": "Veil Pengantin Mutiara",
+      "kategori": "kebaya-pengantin",
+      "image": "/images/dummy/galeri-veil-pengantin-mutiara.svg",
+      "alt": "Tepian veil pengantin dihiasi payet mutiara jepang",
+      "is_dummy": true
+    },
+    {
+      "id": 4,
+      "slug": "kebaya-wisuda-champagne",
+      "title": "Kebaya Wisuda Champagne",
+      "kategori": "gaun-pesta-wisuda",
+      "image": "/images/dummy/galeri-kebaya-wisuda-champagne.svg",
+      "alt": "Kebaya wisuda warna champagne dengan aksen payet di kerah",
+      "is_dummy": true
+    },
+    {
+      "id": 5,
+      "slug": "gaun-pesta-manset-payet",
+      "title": "Gaun Pesta Manset Payet",
+      "kategori": "gaun-pesta-wisuda",
+      "image": "/images/dummy/galeri-gaun-pesta-manset-payet.svg",
+      "alt": "Gaun pesta dengan manset lengan dipayet rapi",
+      "is_dummy": true
+    },
+    {
+      "id": 6,
+      "slug": "seragam-keluarga-lamaran",
+      "title": "Seragam Keluarga Lamaran",
+      "kategori": "gaun-pesta-wisuda",
+      "image": "/images/dummy/galeri-seragam-keluarga-lamaran.svg",
+      "alt": "Kebaya seragam keluarga acara lamaran dengan payet pinggang",
+      "is_dummy": true
+    },
+    {
+      "id": 7,
+      "slug": "macro-simpul-ganda",
+      "title": "Detail Simpul Kunci Ganda",
+      "kategori": "detail-manik",
+      "image": "/images/dummy/galeri-macro-simpul-ganda.svg",
+      "alt": "Foto makro simpul kunci ganda pada payet kristal",
+      "is_dummy": true
+    },
+    {
+      "id": 8,
+      "slug": "macro-mutiara-kristal",
+      "title": "Kombinasi Mutiara dan Kristal",
+      "kategori": "detail-manik",
+      "image": "/images/dummy/galeri-macro-mutiara-kristal.svg",
+      "alt": "Foto makro kombinasi mutiara dan kristal di atas renda",
+      "is_dummy": true
+    },
+    {
+      "id": 9,
+      "slug": "macro-tepi-selendang",
+      "title": "Tepian Selendang Pesta",
+      "kategori": "detail-manik",
+      "image": "/images/dummy/galeri-macro-tepi-selendang.svg",
+      "alt": "Foto makro payet pada tepian selendang pesta",
+      "is_dummy": true
+    }
+  ],
+  "beforeAfter": {
+    "before": "/images/dummy/before.svg",
+    "after": "/images/dummy/after.svg",
+    "altBefore": "Kain kebaya polos sebelum dipayet",
+    "altAfter": "Kain kebaya yang sama sesudah dipayet penuh dan berkilau"
+  },
+  "underside": {
+    "image": "/images/dummy/underside.svg",
+    "alt": "Bagian dalam kain dengan simpul payet yang rata dan rapi",
+    "caption": "Simpul di bagian dalam dirapikan rata agar tidak menusuk atau membuat gatal."
+  }
+}
